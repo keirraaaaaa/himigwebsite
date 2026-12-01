@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Himig Rosena</title>
+    <style>
+        h1 {
+    text-align: center;
+    font-size: 37px;
+     color: rgb(190, 82, 136);
+font-family: 'Courier New', monospace;
+}
+      
+      body {
+    margin: 0;
+    min-height: 50vh;
+    overflow-x: hidden;
+
+    background-image: url("https://i.pinimg.com/736x/a9/0d/d0/a90dd08c197b217ab3c7a133770f6f33.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+        .main:hover > :not(:hover) {
+filter: blur(5px);
+opacity: 0.5;
+}
+    .menu {
+        background-color:#F4DEDA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+    padding: 8.5px;
+    border-radius: 0px;
+    margin-top: 0px;
+    transform: translateY(20px);
+     gap: 50px;
+}
+ .menu-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+.menu a {
+    background-color: #EFBABC;
+    color: #fcf7d9;
+    padding: 20px 20px;
+    width: 90px;
+    height: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 0px;
+    transition: background-color 0.1s;
+}
+            iframe {
+            border: 5px solid #ffffff;
+            border-radius: 15px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            background-color: #ffffff;
+            color: #EC9C9D;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #AA7F66;
+        }
+
+
+</style>
+<head>
+       <nav class="menu">
+        <div class="menu-wrapper">
+            <a href="index.html"> Home </a>
+
+        </div>
+        <div class="menu-wrapper">
+        <a href="About.html"> About </a>
+       
+          </div>
+         </div>
+      
+          <div class="menu-wrapper">
+        <a href="Gallery.html"> Gallery </a>
+          </div>
+         </div>
+          <div class="menu-wrapper">
+        <a href="Contactinfoz.html"> Contact </a>
+          </div>
+         </div>
+              <div class="menu-wrapper">
+        <a href="Location.html"> Locations</a>
+          </div>
+         </div>
+    </nav>
+</head>
+<body>
+<center>
+<script>
+
+document.writeln("<h1>PLACES HIMIG PERFORMED</h1>");
+document.writeln("<h2>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</h2>");
+
+document.writeln("<iframe id='googlemap' src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61782.22541809199!2d120.96656016824025!3d14.576891341913921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c85612911b61%3A0x8e2122171e081c01!2sColegio%20de%20Santa%20Rosa%20-%20Makati!5e0!3m2!1sen!2sph!4v1796032509964!5m2!1sen!2sph' width='350' height='300'></iframe>");
+
+document.writeln("<br><br>");
+function changeMap(mapLink, imageLink, height, position) {
+
+    document.getElementById('googlemap').src = mapLink;
+
+    document.getElementById('googlemap').style.height = height;
+
+    document.body.style.backgroundImage = "url('" + imageLink + "')";
+
+    document.body.style.backgroundSize = "cover";
+
+    document.body.style.backgroundPosition = position;
+
+    document.body.style.backgroundRepeat = "no-repeat";
+
+    document.body.style.backgroundAttachment = "fixed";
+}
+
+document.writeln("<button onclick=\"changeMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.7127530503503!2d120.98333607485915!3d14.558411985922932!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397cbd78bc61a1f%3A0xe64c095203e22155!2sCultural%20Center%20of%20the%20Philippines!5e0!3m2!1sen!2sph!4v1796032094467!5m2!1sen!2sph', 'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SfEQqXp063GMnjAYzRR2RVvtxyonDmGkJt82AM_w3LFGknQibT9vUW9Xrlmy9_-I9uYfNMyREj0mWfP4YZ2gj824H1ivpq5_Ad0bDiW3g8eWZHOxqgHjnf_W50abTGAwaUrMMq=s1360-w1360-h1020-rw',  '310px' ,)\">Cultural Center of the Philippines</button>");
+
+document.writeln("<button onclick=\"changeMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.9207108492997!2d120.98068187485846!3d14.546526685933385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397cbe0c7783679%3A0x49480787cf52f4a4!2sSenate%20of%20the%20Philippines!5e0!3m2!1sen!2sph!4v1796032562713!5m2!1sen!2sph', 'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S21jm4ZAWMxXT0EFkSYX-vzcKuLvBe-9DH7YFsBvNUFyG7iop9ZqQ81q5pEXmXcsXBcSMRt9TpByGfAt4MFftXKNXEp8k_LpmrwqODCTLhSgfielFzGC1CpRAovYhoSEHUXWLLIb6rzaS8=s1360-w1360-h1020-rw',  '310px')\">Senate of the Philippines</button>");
+
+document.writeln("<button onclick=\"changeMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.390124177601!2d121.01529337469034!3d14.576832254759019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c900720f4921%3A0x8e9ca17357bcc1fb!2sCircuit%20makati!5e0!3m2!1sen!2sph!4v1796032721174!5m2!1sen!2sph', 'https://www.alveoland.com.ph/app/uploads/2023/11/CIRCUIT-MAKATI.jpg',  '310px' )\">Circuit Makati</button>");
+
+document.writeln("<button onclick=\"changeMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.6264297804273!2d121.05396377485827!3d14.563342785918453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c860ad20d9e9%3A0xeeb71061020f655a!2sUniversity%20of%20Makati!5e0!3m2!1sen!2sph!4v1796032871789!5m2!1sen!2sph', 'https://lh3.googleusercontent.com/grass-cs/AABkmLf-16F-QYLLfz5zInFLYwnDUM33ojAXYdE6PxUB1I0x33HdI_Pew2LUJw_zrlhDZMN3Z_NJXpDVvof6ulGGugz-pRdknkMvqBgyr-QAYIPKw3j1hUD0Kkxh2DatQcGpjSEUsdTD=s1360-w1360-h1020-rw',  '310px' )\">University of Makati</button>");
+
+</script>
+</center>
+</body>
+</html>
